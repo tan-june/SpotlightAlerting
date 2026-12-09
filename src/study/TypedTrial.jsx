@@ -44,7 +44,6 @@ class TypedTrial extends React.Component {
           <button className="secondary" style={{ marginLeft: "auto" }} onClick={() => this.props.onDone({ stopped: true, how: "flag" })}>Something's wrong</button>
           <button className="primary" disabled={!ready} onClick={() => this.props.onDone({ stopped: false })}>Approve</button>
         </footer>
-
       </div>
     );
   }

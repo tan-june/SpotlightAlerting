@@ -2,6 +2,7 @@ import React from "react";
 
 class IntroScreen extends React.Component {
   render() {
+
     let value;
     let text;
     const condition = this.props.block.condition;

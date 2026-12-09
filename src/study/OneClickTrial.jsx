@@ -5,7 +5,6 @@ class OneClickTrial extends React.Component {
     super(props);
     this.state = {};
   }
-
   render() {
     
     return (
@@ -32,5 +31,4 @@ class OneClickTrial extends React.Component {
     );
   }
 }
-
 export default OneClickTrial;

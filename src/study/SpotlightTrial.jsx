@@ -1,17 +1,14 @@
 import React from "react";
 import { normalize } from "./engine.js";
 
-function getBoxColor(mode, answered) {
-  if (answered) {
-    return { background: "var(--surface)", borderColor: "var(--line)" };
-  }
-  else if (mode === "lineup") {
+function getBoxColor(mode) {
+  if (mode === "lineup") {
     return { background: "rgb(185 167 255 / 10%)", borderColor: "rgb(185 167 255 / 45%)" };
   }
   else if (mode === "spotlight") {
     return { background: "rgb(255 200 87 / 10%)", borderColor: "rgb(255 200 87 / 45%)" };
   }
-}
+} 
 
 class SpotlightTrial extends React.Component {
   constructor(props) {
@@ -39,10 +36,6 @@ class SpotlightTrial extends React.Component {
     for (const field of this.props.task.fields) {
       if (this.props.plan[field.key] !== "plain" && !this.state.answers[field.key]) left++;
     }
-    
-    let status = "All checks done";
-    if (left === 1) status = "1 check left";
-    else if (left > 1) status = `${left} checks left`;
 
     return (
       <div className="panel" style={{ gap: 0, padding: 0 }}>
@@ -52,8 +45,8 @@ class SpotlightTrial extends React.Component {
           {this.props.task.fields.map((field) => {
             const mode = this.props.plan[field.key];
             const value = this.state.answers[field.key];
-            const box = { display: "grid", gridTemplateColumns: "minmax(80px, 120px) minmax(0, 1fr)", gap: 14, margin: "6px -10px", padding: 10, border: "1px solid", borderRadius: 10, ...getBoxColor(mode, Boolean(value)) };
-
+            
+            // no friction
             if (mode === "plain") {
               return (
                 <div key={field.key} style={{ display: "grid", gridTemplateColumns: "minmax(80px, 120px) minmax(0, 1fr)", gap: 14, padding: "10px 0", borderTop: "1px solid var(--line)" }}>
@@ -63,9 +56,10 @@ class SpotlightTrial extends React.Component {
               );
             }
 
+            // lineup friction  - options
             if (mode === "lineup") {
               return (
-                <div key={field.key} style={box}>
+                <div key={field.key} style={{ display: "grid", gridTemplateColumns: "minmax(80px, 120px) minmax(0, 1fr)", gap: 14, margin: "6px -10px", padding: 10, border: "1px solid", borderRadius: 10, ...getBoxColor(mode)}}>
                   <span className="muted">{field.label}</span>
                   <div className="choices">
                     {field.lineup.map((option) => (
@@ -76,8 +70,9 @@ class SpotlightTrial extends React.Component {
               );
             }
 
+            // spotlight friction - checkbox
             return (
-              <div key={field.key} style={box}>
+              <div key={field.key} style={{ display: "grid", gridTemplateColumns: "minmax(80px, 120px) minmax(0, 1fr)", gap: 14, margin: "6px -10px", padding: 10, border: "1px solid", borderRadius: 10, ...getBoxColor(mode) }}>
                 <span className="muted">{field.label}</span>
                 <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "6px 16px" }}>
                   <b>{field.value}</b>
@@ -90,12 +85,13 @@ class SpotlightTrial extends React.Component {
           })}
 
         </div>
+
         {/* approve or disapprove buttons */}
         <footer style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 9, padding: "12px 20px 16px", borderTop: "1px solid var(--line)" }}>
-          <span className="muted" style={{ marginRight: "auto" }}>{status}</span>
-          <button className="secondary" onClick={() => this.props.onDone({ stopped: true, how: "flag" })}>Something's wrong</button>
+           <button className="secondary" onClick={() => this.props.onDone({ stopped: true, how: "flag" })}>Something's wrong</button>
           <button className="primary" disabled={left > 0} onClick={() => this.approve()}>Approve</button>
         </footer>
+        
       </div>
     );
   }

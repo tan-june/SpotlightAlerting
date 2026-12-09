@@ -49,7 +49,6 @@ class InstantTrial extends React.Component {
           <span className="muted" style={{ marginRight: "auto" }}>Done | {this.state.left}s to undo</span>
           <button className="secondary" onClick={() => this.undo()}>Undo</button>
         </footer>
-
       </div>
     );
   }

@@ -39,7 +39,7 @@ class DoneScreen extends React.Component {
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
             <AssistantLogo />
             <div style={{ display: "grid", gap: 6, padding: "12px 14px", background: "var(--soft)", border: "1px solid var(--line)", borderRadius: 12, color: "var(--text-2)" }}>
-              <p><b>Thank you for participating!</b> You kept a close eye on me, and that's exactly what this study needed.</p>
+              <p><b>Thank you for participating in the study!</b></p>
             </div>
           </div>
         </div>

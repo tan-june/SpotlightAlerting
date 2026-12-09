@@ -8,14 +8,14 @@ class App extends React.Component {
   constructor(props) {
     super(props);
     this.state = {};
-    this.state.view = "explanation";
+    this.state.view = "";
   }
 
   render() {
     if (this.state.view === "study"){
       return <Study onOverview={() => this.setState({ view: "explanation" })} />;
     }
-    else if (this.state.view === "explanation") {
+    else {
       return <Explanation onStart={() => this.setState({ view: "study" })} />;
     }
   }

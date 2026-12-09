@@ -19,7 +19,7 @@ class FeedbackScreen extends React.Component {
     return (
       <section className="screen">
         <div className="panel">
-          <h1 style={{ display: "flex", alignItems: "center", gap: 12 }}><AssistantLogo size={40} />What Gizmo actually did</h1>
+          <h1 style={{ display: "flex", alignItems: "center", gap: 12 }}><AssistantLogo size={40} />Let's see what What Gizmo actually did:</h1>
 
           <table style={{ width: "100%", borderCollapse: "collapse", marginTop: 12 }}>
             <thead>
@@ -38,7 +38,6 @@ class FeedbackScreen extends React.Component {
                     <td style={{ padding: "8px" }}><b>{result.task.title}</b></td>
                     <td style={{ padding: "8px" }} className="muted">“{result.task.request}”</td>
                     <td style={{ padding: "8px" }} className={status[0]}>{status[1]}</td>
-                    {this.props.overlay && <td style={{ padding: "8px" }} className="muted">{result.risk} ({result.tier}) · {result.isError ? "planted error" : "correct"}</td>}
                   </tr>
                 );
               })}

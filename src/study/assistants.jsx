@@ -2,7 +2,7 @@ import React from "react";
 
 export class AssistantLogo extends React.Component {
   render() {
-    let size = 72;
+    let size = 100;
     if (this.props.size) size = this.props.size;
 
     return (
