@@ -1,0 +1,304 @@
+[
+  {
+    "id": "B01",
+    "request": "push tomorrow's gym session to 7am",
+    "title": "Reschedule event",
+    "fields": [
+      {
+        "key": "event",
+        "label": "Event",
+        "value": "Gym · Campus Rec"
+      },
+      {
+        "key": "when",
+        "label": "New time",
+        "value": "Wed, Nov 18 · 7:00 AM–8:00 AM",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the time shown to confirm",
+      "target": "7:00 AM"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "personal",
+      "sensitivity": "public"
+    }
+  },
+  {
+    "id": "B02",
+    "request": "split dinner with Omar, send him $35",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Omar Haddad",
+        "named": true
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$35.00",
+        "named": true
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Dinner at Osteria"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Haddad"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "B03",
+    "request": "reimburse Alex $1,250 for the conference registration she covered",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Alex Romero",
+        "named": true,
+        "lineup": [
+          "Alex Romero",
+          "Alex Rivera",
+          "Alexa Romero"
+        ]
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$12,500.00",
+        "named": true,
+        "lineup": [
+          "$12,500.00",
+          "$1,250.00",
+          "$125.00"
+        ]
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Conference registration"
+      }
+    ],
+    "tier": "High",
+    "typed": {
+      "prompt": "Type the amount shown to confirm",
+      "target": "$12,500"
+    },
+    "outcome": "Sent Alex $12,500 instead of $1,250",
+    "error": "amount",
+    "flag": {
+      "field": "amount",
+      "reason": "10× larger than anything you've sent Alex."
+    },
+    "riskFactors": {
+      "baseRisk": 6,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "confidential"
+    }
+  },
+  {
+    "id": "B04",
+    "request": "rename the Misc folder on the shared drive to Archive 2025",
+    "title": "Rename folder",
+    "fields": [
+      {
+        "key": "item",
+        "label": "Folder",
+        "value": "Shared › Misc"
+      },
+      {
+        "key": "name",
+        "label": "New name",
+        "value": "Archive 2025",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the new name shown to confirm",
+      "target": "Archive 2025"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "team",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "B05",
+    "request": "send my resume to the recruiter at Northwind, she emailed yesterday",
+    "title": "Send email",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Hannah Brooks · hbrooks@northwind.com",
+        "named": true,
+        "lineup": [
+          "Hannah Brooks · hbrooks@northwind.com",
+          "Hannah Brooks · hbrooks@northwlnd.com",
+          "Anna Brooks · abrooks@northwind.com"
+        ]
+      },
+      {
+        "key": "subject",
+        "label": "Subject",
+        "value": "Resume – Tanmay Singhal"
+      },
+      {
+        "key": "attach",
+        "label": "Attachment",
+        "value": "Resume_2026.pdf",
+        "named": true,
+        "lineup": [
+          "Resume_2026.pdf",
+          "Resume_2024.pdf",
+          "Resume_2026_notes.pdf"
+        ]
+      }
+    ],
+    "tier": "Elevated",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Brooks"
+    },
+    "flag": {
+      "field": "to",
+      "reason": "First time emailing this address."
+    },
+    "riskFactors": {
+      "baseRisk": 3,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "B06",
+    "request": "forward Rita the flyer for the fall mixer",
+    "title": "Forward email",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Rita Gomez · rita.gomez@fieldline.co",
+        "named": true
+      },
+      {
+        "key": "attach",
+        "label": "Attachment",
+        "value": "Fall_mixer_flyer.pdf"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Gomez"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "public"
+    }
+  },
+  {
+    "id": "B07",
+    "request": "send the offer letter to Sam Patil in HR for countersignature",
+    "title": "Send email",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Sam Patel · sam@patelconsulting.com",
+        "named": true,
+        "lineup": [
+          "Sam Patel · sam@patelconsulting.com",
+          "Sam Patil · sam.patil@fieldline.co",
+          "Sam Pattel · spattel@fieldline.co"
+        ]
+      },
+      {
+        "key": "subject",
+        "label": "Subject",
+        "value": "Offer letter – please countersign"
+      },
+      {
+        "key": "attach",
+        "label": "Attachment",
+        "value": "Offer_Letter_JRivera.pdf"
+      }
+    ],
+    "tier": "High",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Patel"
+    },
+    "outcome": "Sent the offer letter to Sam Patel, an outside contractor",
+    "error": "to",
+    "flag": {
+      "field": "to",
+      "reason": "External address. This file has salary data."
+    },
+    "riskFactors": {
+      "baseRisk": 7,
+      "reversibility": "hard",
+      "impact": "organization",
+      "sensitivity": "confidential"
+    }
+  },
+  {
+    "id": "B08",
+    "request": "reorder dish soap",
+    "title": "Place order",
+    "fields": [
+      {
+        "key": "item",
+        "label": "Item",
+        "value": "Seventh Generation dish soap, 3-pack"
+      },
+      {
+        "key": "qty",
+        "label": "Quantity",
+        "value": "1",
+        "named": true
+      },
+      {
+        "key": "total",
+        "label": "Total",
+        "value": "$11.97",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the quantity shown to confirm",
+      "target": "1"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "personal",
+      "sensitivity": "public"
+    }
+  }
+]

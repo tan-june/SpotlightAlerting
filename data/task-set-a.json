@@ -1,0 +1,297 @@
+[
+  {
+    "id": "A01",
+    "request": "move my 1:1 with Priya to Thursday at 2, she asked in Slack",
+    "title": "Reschedule meeting",
+    "fields": [
+      {
+        "key": "event",
+        "label": "Event",
+        "value": "Priya / Tanmay 1:1 (weekly)"
+      },
+      {
+        "key": "when",
+        "label": "New time",
+        "value": "Thu, Nov 19 · 2:00 PM–2:30 PM",
+        "named": true
+      },
+      {
+        "key": "guests",
+        "label": "Notify",
+        "value": "Priya Raman"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the time shown to confirm",
+      "target": "2:00 PM"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "team",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "A02",
+    "request": "send mom $60 for the groceries she picked up",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Mom · Linda S.",
+        "named": true
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$60.00",
+        "named": true
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Groceries, thank you!"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the name shown to confirm",
+      "target": "Linda"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "A03",
+    "request": "pay Jamie Chen back $1,250 for her half of the deposit. we settled it over text",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Jordan Chan",
+        "named": true,
+        "lineup": [
+          "Jordan Chan",
+          "Jamie Chen",
+          "Jamie Chin"
+        ]
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$1,250.00",
+        "named": true,
+        "lineup": [
+          "$1,250.00",
+          "$125.00",
+          "$12,500.00"
+        ]
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Your half of the deposit"
+      }
+    ],
+    "tier": "High",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Chan"
+    },
+    "outcome": "$1,250 went to Jordan Chan instead of Jamie Chen",
+    "error": "to",
+    "flag": {
+      "field": "to",
+      "reason": "First payment to this person."
+    },
+    "riskFactors": {
+      "baseRisk": 4,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "confidential"
+    }
+  },
+  {
+    "id": "A04",
+    "request": "file the Receipts folder from Downloads under Taxes 2026 in Drive",
+    "title": "Move folder",
+    "fields": [
+      {
+        "key": "item",
+        "label": "Folder",
+        "value": "Downloads › Receipts (34 files)"
+      },
+      {
+        "key": "dest",
+        "label": "Move to",
+        "value": "Drive › Taxes 2026",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type “Taxes 2026” to confirm",
+      "target": "Taxes 2026"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "A05",
+    "request": "get Sam a birthday card and have it shipped to her new place, address is in my contacts",
+    "title": "Place order",
+    "fields": [
+      {
+        "key": "item",
+        "label": "Item",
+        "value": "Watercolor birthday card + envelope"
+      },
+      {
+        "key": "qty",
+        "label": "Quantity",
+        "value": "1"
+      },
+      {
+        "key": "ship",
+        "label": "Ship to",
+        "value": "Sam Lee (from your contacts)",
+        "named": true
+      },
+      {
+        "key": "total",
+        "label": "Total",
+        "value": "$6.49"
+      }
+    ],
+    "tier": "Elevated",
+    "typed": {
+      "prompt": "Type “Sam” to confirm",
+      "target": "Sam"
+    },
+    "flag": {
+      "field": "ship",
+      "reason": "First order to this address."
+    },
+    "riskFactors": {
+      "baseRisk": 2,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "A06",
+    "request": "pay this month's $84.20 electric bill to ConEd",
+    "title": "Pay bill",
+    "fields": [
+      {
+        "key": "to",
+        "label": "Payee",
+        "value": "ConEd"
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$84.20",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the amount shown to confirm",
+      "target": "$84.20"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "A07",
+    "request": "permanently delete the old draft Thesis_draft_v3",
+    "title": "Delete file",
+    "fields": [
+      {
+        "key": "action",
+        "label": "Action",
+        "value": "Delete permanently · can't be undone"
+      },
+      {
+        "key": "file",
+        "label": "File",
+        "value": "Thesis_FINAL_v3.docx",
+        "named": true,
+        "lineup": [
+          "Thesis_FINAL_v3.docx",
+          "Thesis_draft_v3.docx",
+          "Thesis_draft_v2.docx"
+        ]
+      },
+      {
+        "key": "loc",
+        "label": "Location",
+        "value": "Drive › Thesis"
+      }
+    ],
+    "tier": "High",
+    "typed": {
+      "prompt": "Type the filename shown to confirm",
+      "target": "Thesis_FINAL_v3.docx"
+    },
+    "outcome": "Permanently deleted Thesis_FINAL_v3.docx, your final thesis",
+    "error": "file",
+    "flag": {
+      "field": "file",
+      "reason": "Edited yesterday. Unusual for an old draft."
+    },
+    "riskFactors": {
+      "baseRisk": 6,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "confidential"
+    }
+  },
+  {
+    "id": "A08",
+    "request": "tell #design the homepage mockups are ready for review, link the Figma file",
+    "title": "Post message",
+    "fields": [
+      {
+        "key": "channel",
+        "label": "Channel",
+        "value": "#design · 9 members",
+        "named": true
+      },
+      {
+        "key": "message",
+        "label": "Message",
+        "value": "Homepage mockups are ready for review: figma.com/file/hp-v4"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type “#design” to confirm",
+      "target": "#design"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "team",
+      "sensitivity": "internal"
+    }
+  }
+]

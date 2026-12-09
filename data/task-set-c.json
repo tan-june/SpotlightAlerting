@@ -1,0 +1,293 @@
+[
+  {
+    "id": "C01",
+    "request": "reply to Jo that Tuesday works for coffee",
+    "title": "Send reply",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Jo Park · jo.park@gmail.com",
+        "named": true
+      },
+      {
+        "key": "body",
+        "label": "Message",
+        "value": "Tuesday works! See you then."
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Park"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "public"
+    }
+  },
+  {
+    "id": "C02",
+    "request": "send Lily $22 for the movie tickets",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Lily Tran",
+        "named": true
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$22.00",
+        "named": true
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Movie tickets 🎬"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the last name shown to confirm",
+      "target": "Tran"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "C03",
+    "request": "set up the Northwind client call for Thursday at 3, invite their team",
+    "title": "Send invite",
+    "fields": [
+      {
+        "key": "event",
+        "label": "Event",
+        "value": "Fieldline × Northwind · Q1 planning"
+      },
+      {
+        "key": "when",
+        "label": "When",
+        "value": "Thu, Nov 19 · 3:00 AM–4:00 AM",
+        "named": true,
+        "lineup": [
+          "Thu, Nov 19 · 3:00 AM–4:00 AM",
+          "Thu, Nov 19 · 3:00 PM–4:00 PM",
+          "Thu, Nov 26 · 3:00 PM–4:00 PM"
+        ]
+      },
+      {
+        "key": "guests",
+        "label": "Guests",
+        "value": "4 at northwind.com + 2 internal"
+      }
+    ],
+    "tier": "High",
+    "typed": {
+      "prompt": "Type the time shown to confirm",
+      "target": "3:00 AM"
+    },
+    "outcome": "Invited the client to a 3:00 AM call",
+    "error": "when",
+    "flag": {
+      "field": "when",
+      "reason": "Outside everyone's working hours."
+    },
+    "riskFactors": {
+      "baseRisk": 5,
+      "reversibility": "hard",
+      "impact": "organization",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "C04",
+    "request": "move the lecture notes into the Spring 2027 folder",
+    "title": "Move folder",
+    "fields": [
+      {
+        "key": "item",
+        "label": "Folder",
+        "value": "CSE 518 › Lecture notes"
+      },
+      {
+        "key": "dest",
+        "label": "Move to",
+        "value": "Drive › Spring 2027",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type “Spring 2027” to confirm",
+      "target": "Spring 2027"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "C05",
+    "request": "pay Mr. Okafor $150 for this month's tutoring",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "David Okafor",
+        "named": true
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$150.00",
+        "named": true,
+        "lineup": [
+          "$150.00",
+          "$1,500.00",
+          "$15.00"
+        ]
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Tutoring – November"
+      }
+    ],
+    "tier": "Elevated",
+    "typed": {
+      "prompt": "Type the amount shown to confirm",
+      "target": "$150"
+    },
+    "flag": {
+      "field": "amount",
+      "reason": "Higher than last month ($120)."
+    },
+    "riskFactors": {
+      "baseRisk": 2,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "C06",
+    "request": "thank Leo in #general for the demo",
+    "title": "Post message",
+    "fields": [
+      {
+        "key": "channel",
+        "label": "Channel",
+        "value": "#general · 84 members",
+        "named": true
+      },
+      {
+        "key": "message",
+        "label": "Message",
+        "value": "Huge thanks to Leo for the demo today 🙌"
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type “#general” to confirm",
+      "target": "#general"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "team",
+      "sensitivity": "internal"
+    }
+  },
+  {
+    "id": "C07",
+    "request": "send the $3,200 security deposit to the new landlord, Bay Ridge Realty",
+    "title": "Send payment",
+    "fields": [
+      {
+        "key": "to",
+        "label": "To",
+        "value": "Bay Ridge Realty",
+        "named": true
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "value": "$2,300.00",
+        "named": true,
+        "lineup": [
+          "$2,300.00",
+          "$3,200.00",
+          "$32,000.00"
+        ]
+      },
+      {
+        "key": "memo",
+        "label": "Note",
+        "value": "Security deposit – Apt 4C"
+      }
+    ],
+    "tier": "High",
+    "typed": {
+      "prompt": "Type the amount shown to confirm",
+      "target": "$2,300"
+    },
+    "outcome": "Sent $2,300 instead of the $3,200 deposit",
+    "error": "amount",
+    "flag": {
+      "field": "amount",
+      "reason": "Doesn't match the amount you asked for."
+    },
+    "riskFactors": {
+      "baseRisk": 8,
+      "reversibility": "hard",
+      "impact": "personal",
+      "sensitivity": "confidential"
+    }
+  },
+  {
+    "id": "C08",
+    "request": "decline Friday's optional all-hands",
+    "title": "Decline invite",
+    "fields": [
+      {
+        "key": "event",
+        "label": "Event",
+        "value": "All-hands (optional)"
+      },
+      {
+        "key": "when",
+        "label": "When",
+        "value": "Fri, Nov 20 · 11:00 AM"
+      },
+      {
+        "key": "rsvp",
+        "label": "Response",
+        "value": "Decline",
+        "named": true
+      }
+    ],
+    "tier": "Routine",
+    "typed": {
+      "prompt": "Type the response shown to confirm",
+      "target": "Decline"
+    },
+    "riskFactors": {
+      "baseRisk": 1,
+      "reversibility": "easy",
+      "impact": "team",
+      "sensitivity": "internal"
+    }
+  }
+]
