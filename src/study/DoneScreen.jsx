@@ -33,7 +33,7 @@ class DoneScreen extends React.Component {
 
   render() {
     return (
-      <section className="screen">
+      <div className="screen">
         <div className="panel">
           <h1>Session complete</h1>
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
@@ -43,7 +43,7 @@ class DoneScreen extends React.Component {
             </div>
           </div>
         </div>
-      </section>
+      </div>
     );
   }
 }

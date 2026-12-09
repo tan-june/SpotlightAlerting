@@ -47,7 +47,7 @@ class Explanation extends React.Component {
           </button>
         </header>
 
-        <section style={{ display: "grid", gap: 8 }}>
+        <div style={{ display: "grid", gap: 8 }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 12 }}>
 
             <Example
@@ -84,7 +84,7 @@ class Explanation extends React.Component {
             </Example>
 
           </div>
-        </section>
+        </div>
 
         <Playground />
       </main>

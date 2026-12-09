@@ -22,13 +22,13 @@ class TrialScreen extends React.Component {
     }
     
     return (
-      <section className="screen">
+      <div className="screen">
         <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "12px 16px", background: "var(--soft)", border: "1px solid #bfdbfe", borderRadius: 12 }}>
           <AssistantLogo size={28} />
           <p style={{ fontSize: 15, fontWeight: 600 }}>You asked Gizmo: “{this.props.trial.task.request}”</p>
         </div>
         {screen}
-      </section>
+      </div>
     );
   }
 }

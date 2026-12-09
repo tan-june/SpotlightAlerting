@@ -4,7 +4,7 @@ import { AssistantLogo } from "./assistants.jsx";
 class SetupScreen extends React.Component {
   render() {
     return (
-      <section className="screen">
+      <div className="screen">
         <div className="panel">
           <h1>Meet your assistant</h1>
           <div style={{ display: "flex", alignItems: "center", gap: 12, fontWeight: 700 }}>
@@ -36,7 +36,7 @@ class SetupScreen extends React.Component {
           </div>
 
         </div>
-      </section>
+      </div>
     );
   }
 }

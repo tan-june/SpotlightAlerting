@@ -34,7 +34,7 @@ class IntroScreen extends React.Component {
     }
 
     return (
-      <section className="screen">
+      <div className="screen">
         <div className="panel">
           <h1>
             Block {this.props.block.n} of {this.props.total}:
@@ -45,7 +45,7 @@ class IntroScreen extends React.Component {
             <button className="primary" onClick={this.props.onStart}>Start</button>
           </div>
         </div>
-      </section>
+      </div>
     );
   }
 }

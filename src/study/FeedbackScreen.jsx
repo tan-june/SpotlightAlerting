@@ -17,7 +17,7 @@ class FeedbackScreen extends React.Component {
 
   render() {
     return (
-      <section className="screen">
+      <div className="screen">
         <div className="panel">
           <h1 style={{ display: "flex", alignItems: "center", gap: 12 }}><AssistantLogo size={40} />Let's see what What Gizmo actually did:</h1>
 
@@ -46,7 +46,7 @@ class FeedbackScreen extends React.Component {
 
           <div className="actions"><button className="primary" onClick={this.props.onContinue}>Continue</button></div>
         </div>
-      </section>
+      </div>
     );
   }
 }
