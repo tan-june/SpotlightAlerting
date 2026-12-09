@@ -18,8 +18,8 @@ export const VIGILANCE_KEEP = 0.7;
 export const CAREFUL_MS = 4000;
 
 // change to one for the video
-export const TASKS_PER_BLOCK = 1;
-// export const TASKS_PER_BLOCK = 8;
+// export const TASKS_PER_BLOCK = 1;
+export const TASKS_PER_BLOCK = 8;
 export const FEEDBACK_MS = 1300; 
 export const UNDO_SECONDS = 5; 
 
